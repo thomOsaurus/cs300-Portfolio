@@ -47,6 +47,7 @@ header {
 
 nav ul {
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     gap: 30px;
     list-style: none;
@@ -60,7 +61,7 @@ nav a {
     font-weight: 600;
 }
 
-nav a:hover 
+nav a:hover, 
 nav a:focus-visible {
     color: var(--accent-color);
 }
@@ -237,4 +238,45 @@ nav a {
 /* Improvement 2: footer spacing*/
 footer {
     padding-left: 30px;
+}
+
+/* Accessible project and contact links */
+.project-links a,
+#contact a,
+footer a {
+    color: var(--accent-color);
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.project-links a:hover,
+#contact a:hover,
+footer a:hover {
+    color: var(--text-color);
+}
+
+.project-links a:focus-visible,
+#contact a:focus-visible,
+footer a:focus-visible {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 4px;
+}
+
+#home h2 {
+    text-align:center;
+}
+
+/* Small screen navigation */
+
+@media (max-width: 480px) {
+    nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        display: inline-block;
+        padding: 8px 12px;
+        font-size: 0.9rem;
+    }
 }
